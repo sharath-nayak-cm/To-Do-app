@@ -1,0 +1,11 @@
+{
+  "name": "Voice Tasks",
+  "description": "A minimalist ToDo application with voice input support, task editing, and visual completion indicators.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice-input",
+    "task-management"
+  ]
+}
